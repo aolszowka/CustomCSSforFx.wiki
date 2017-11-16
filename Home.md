@@ -11,7 +11,7 @@ Welcome to the CustomCSSforFx wiki!
 ## General UI Tweaks
 
 ## Location Bar Tweaks
-* pageaction_button_in_location_bar_hidden.css
+* [[pageaction_button_in_location_bar_hidden.css]]
 
 ## Tab Tweaks
 
